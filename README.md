@@ -1,18 +1,26 @@
 # mavenrepo
-This is a Java-based calculator built with Maven that was used throughout the Fall 2026 semester for CSCI 475: Dev-ops to practice and demonstration automated Continuous Integration and Continuous Deployment.
+This is a Java-based calculator built with Maven that was used throughout the Fall 2026 semester for CSCI 475: Dev-ops to practice and demonstrate automated Continuous Integration and Continuous Deployment.
 
 This project uses:
 
 -Java 25
 
 -Maven 3.9.16
+
 -JUnit
+
 -Jenkins 2.580.2
+
 -Docker
+
 -Docker Hub
+
 -Kubernetes
+
 -Docker Desktop
+
 -kubectl
+
 
 The Jenkins pipeline automates the following stages:
 
