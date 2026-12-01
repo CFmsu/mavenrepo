@@ -1,0 +1,13 @@
+
+.git
+.github
+.idea
+.vscode
+*.iml
+
+target/
+*.log
+
+Jenkinsfile
+README.md
+k8s/
