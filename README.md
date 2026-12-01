@@ -22,6 +22,7 @@ This project uses:
 -kubectl
 
 
+
 The Jenkins pipeline automates the following stages:
 
 Checkout GitHub: Retrieves the project from the main branch.
