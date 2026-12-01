@@ -51,3 +51,10 @@ kubectl get svc -n maventest
 kubectl get endpoints -n maventest
 
 kubectl rollout status deployment/maventest -n maventest
+
+
+The Jenkins pipeline successfully completed all seven stages. The Docker image was pushed to Docker Hub, and Kubernetes successfully deployed two application replicas.
+
+Both Pods reached Running and Ready status. The Kubernetes Service successfully routed requests to the application, which returned the expected calculator webpage.
+
+The application was also successfully accessed through browser-based port forwarding.
